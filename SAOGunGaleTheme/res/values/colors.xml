@@ -20,7 +20,5 @@
     <drawable name="arrow_bottom">#00000000</drawable>
     <drawable name="arrow">#00000000</drawable>
     <drawable name="triangle_on">#00000000</drawable>
-    <drawable name="sms_top">#414141</drawable>
-    <drawable name="sms_bottom">#414141</drawable>
 
 </resources>
