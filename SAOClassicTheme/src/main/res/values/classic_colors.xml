@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <color name="item_title_normal">#666666</color>
+  <color name="item_title_selected">#ffffff</color>
+  <color name="dialog_title">#333333</color>
+  <color name="dialog_message">#777777</color>
+  <drawable name="sms_top">#e4e5e6</drawable>
+  <drawable name="sms_bottom">#e4e5e6</drawable>
+  <drawable name="dim_window">#7f000000</drawable>
+  <drawable name="list_background">#00123456</drawable>
+  <color name="popup_accept">#00123456</color>
+  <color name="popup_deny">#00123456</color>
+</resources>
