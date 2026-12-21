@@ -1,0 +1,6 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:exitFadeDuration="@android:integer/config_shortAnimTime">
+    <item android:state_pressed="true" android:drawable="@drawable/rectangles_on" />
+    <item android:state_selected="true" android:drawable="@drawable/rectangles_hover" />
+    <item android:drawable="@android:color/transparent" />
+</selector>

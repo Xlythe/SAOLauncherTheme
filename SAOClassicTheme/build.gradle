@@ -1,0 +1,17 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace 'com.xlythe.saolauncher.theme.classic'
+    compileSdk 37
+    defaultConfig {
+        applicationId 'com.xlythe.saolauncher.theme.classic'
+        minSdk 14
+        targetSdk 37
+        versionCode 1
+        versionName '1.0'
+    }
+}
+
+dependencies {
+    implementation 'com.xlythe:theme-engine:3.0.1'
+}

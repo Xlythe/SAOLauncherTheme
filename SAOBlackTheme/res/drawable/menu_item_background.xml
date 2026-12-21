@@ -1,4 +1,5 @@
-<selector xmlns:android="http://schemas.android.com/apk/res/android">
+<selector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:exitFadeDuration="@android:integer/config_shortAnimTime">
     <item android:state_pressed="true" android:drawable="@drawable/rectangles_on" />
     <item android:drawable="@drawable/rectangles_off" />
 </selector>
